@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#10182b"><title>ALZZZ AI Studio</title>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<header><div class="brand"><span class="spark">✦</span><div><b>ALZZZ AI STUDIO</b><small>Story to 3D animation</small></div></div><span class="pill">BETA</span></header>
+<main>
+  <section class="hero"><div><p class="eyebrow">AI ANIMATION WORKSPACE</p><h1>Cerita jadi <em>adegan 3D.</em></h1><p class="muted">Tulis cerita. Susun karakter, gerakan, dialog, dan subtitle secara otomatis.</p></div></section>
+  <section class="panel input-panel">
+    <label for="story">CERITA KAMU</label>
+    <textarea id="story" rows="5" placeholder="Contoh: Budi dan Sari bertemu di pasar. Budi melambaikan tangan lalu mengajak Sari mencoba motor barunya. Sari tersenyum dan menjawab, Ayo kita coba!">Budi dan Sari bertemu di pasar. Budi melambaikan tangan lalu mengajak Sari mencoba motor barunya. Sari tersenyum dan menjawab, Ayo kita coba!</textarea>
+    <div class="controls">
+      <label class="field">Gaya visual<select id="style"><option value="cartoon">Kartun 3D</option><option value="cinematic">Cinematic</option><option value="toy">Toy / lucu</option></select></label>
+      <label class="field">Durasi<select id="duration"><option value="12">12 detik</option><option value="20">20 detik</option><option value="30">30 detik</option></select></label>
+    </div>
+    <button id="generate" class="primary">✦ Ubah cerita jadi adegan</button>
+    <p class="hint">Mode demo berjalan tanpa API. Sambungkan AI backend untuk hasil cerita yang lebih cerdas.</p>
+  </section>
+  <section class="panel preview-panel">
+    <div class="section-head"><div><span class="eyebrow">LIVE PREVIEW</span><h2>Studio 3D</h2></div><span id="sceneCount" class="pill">0 ADEGAN</span></div>
+    <div class="viewport"><canvas id="stage"></canvas><div class="scene-tag" id="sceneLabel">Adegan siap dibuat</div><div class="subtitle" id="subtitle">Subtitle akan tampil di sini</div></div>
+    <div class="transport"><button id="play" class="play">▶ Preview</button><button id="record" class="record">● Rekam</button></div>
+    <div class="timeline"><div class="time-row"><b id="timeReadout">00:00 / 00:12</b><input id="seek" type="range" min="0" max="12" value="0" step=".1"></div><div id="clips" class="clips"></div></div>
+    <div class="scene-list" id="sceneList"></div>
+  </section>
+  <section class="panel"><div class="section-head"><div><span class="eyebrow">ALUR PRODUKSI</span><h2>Yang dibuat AI</h2></div></div>
+    <div class="feature-grid"><div>🧍<b>Karakter</b><small>Tokoh dan posisi</small></div><div>🕺<b>Gerakan</b><small>Jalan, bicara, melambai</small></div><div>💬<b>Dialog</b><small>Kalimat tiap tokoh</small></div><div>字幕<b>Subtitle</b><small>Sinkron dengan adegan</small></div></div>
+  </section>
+</main>
+<footer>ALZZZ AI STUDIO · Dibuat untuk layar HP</footer>
+<script type="module" src="./src/main.js"></script>
+</body></html>
